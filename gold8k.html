@@ -1,0 +1,1419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GOLD 8K | Premium IPTV Streaming Service 2026 | 4K & 8K Live TV</title>
+<meta name="description" content="Experience the ultimate luxury IPTV streaming with GOLD 8K. 68,000+ channels, 50,000+ VOD, 4K & 8K quality, zero buffering. Best premium IPTV service 2026.">
+<meta name="keywords" content="premium IPTV, 4K IPTV, 8K IPTV, live TV streaming, VOD movies series, fast IPTV servers, multi-device IPTV, zero buffering IPTV, best IPTV service 2026">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --gold: #C9A227;
+    --gold-light: #E8C547;
+    --gold-dark: #A07D10;
+    --black: #111111;
+    --white: #ffffff;
+    --off-white: #f9f7f2;
+    --gray: #888888;
+    --light-gray: #f0ede8;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Jost', sans-serif;
+    background: var(--white);
+    color: var(--black);
+    overflow-x: hidden;
+  }
+
+  /* ---- SCROLLBAR ---- */
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { background: var(--off-white); }
+  ::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 3px; }
+
+  /* ---- UTILITY ---- */
+  .gold-text { color: var(--gold); }
+  .section-label {
+    font-family: 'Jost', sans-serif;
+    font-size: 11px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--gold);
+    font-weight: 600;
+    margin-bottom: 12px;
+    display: block;
+  }
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    font-weight: 700;
+    color: var(--black);
+    line-height: 1.2;
+  }
+  .gold-divider {
+    width: 60px; height: 2px;
+    background: linear-gradient(90deg, var(--gold), var(--gold-light));
+    margin: 20px auto;
+  }
+
+  /* ---- NAV ---- */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+    background: rgba(255,255,255,0.97);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(201,162,39,0.2);
+    padding: 0 5%;
+    height: 70px;
+    display: flex; align-items: center; justify-content: space-between;
+    transition: box-shadow 0.3s;
+  }
+  nav.scrolled { box-shadow: 0 4px 30px rgba(201,162,39,0.15); }
+
+  .logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.6rem;
+    font-weight: 900;
+    letter-spacing: 2px;
+    color: var(--black);
+  }
+  .logo span { color: var(--gold); }
+
+  .nav-links {
+    display: flex; align-items: center; gap: 32px;
+    list-style: none;
+  }
+  .nav-links a {
+    font-size: 13px; font-weight: 500; letter-spacing: 1px;
+    text-transform: uppercase; color: var(--black);
+    text-decoration: none; transition: color 0.2s;
+    position: relative;
+  }
+  .nav-links a::after {
+    content: ''; position: absolute; bottom: -4px; left: 0; right: 0;
+    height: 1px; background: var(--gold); transform: scaleX(0);
+    transition: transform 0.3s; transform-origin: left;
+  }
+  .nav-links a:hover { color: var(--gold); }
+  .nav-links a:hover::after { transform: scaleX(1); }
+
+  .btn-primary {
+    background: linear-gradient(135deg, var(--gold), var(--gold-light));
+    color: var(--black);
+    border: none; border-radius: 2px;
+    padding: 12px 28px;
+    font-family: 'Jost', sans-serif;
+    font-size: 12px; font-weight: 600;
+    letter-spacing: 2px; text-transform: uppercase;
+    cursor: pointer; text-decoration: none;
+    display: inline-block;
+    transition: all 0.3s;
+    box-shadow: 0 4px 20px rgba(201,162,39,0.3);
+  }
+  .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 30px rgba(201,162,39,0.5);
+  }
+  .btn-outline {
+    background: transparent;
+    color: var(--gold);
+    border: 1.5px solid var(--gold);
+    border-radius: 2px;
+    padding: 12px 28px;
+    font-family: 'Jost', sans-serif;
+    font-size: 12px; font-weight: 600;
+    letter-spacing: 2px; text-transform: uppercase;
+    cursor: pointer; text-decoration: none;
+    display: inline-block;
+    transition: all 0.3s;
+  }
+  .btn-outline:hover {
+    background: var(--gold);
+    color: var(--black);
+    box-shadow: 0 8px 30px rgba(201,162,39,0.4);
+    transform: translateY(-2px);
+  }
+
+  /* ---- HAMBURGER ---- */
+  .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; }
+  .hamburger span {
+    width: 24px; height: 2px; background: var(--black); transition: all 0.3s;
+  }
+
+  /* ---- HERO ---- */
+  .hero {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1508 50%, #0a0a0a 100%);
+    display: flex; align-items: center;
+    position: relative; overflow: hidden;
+    padding: 120px 5% 80px;
+  }
+  .hero::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: radial-gradient(ellipse 60% 50% at 70% 50%, rgba(201,162,39,0.12) 0%, transparent 70%),
+                radial-gradient(ellipse 40% 60% at 20% 80%, rgba(201,162,39,0.06) 0%, transparent 60%);
+  }
+  .hero-particles {
+    position: absolute; inset: 0; overflow: hidden;
+  }
+  .particle {
+    position: absolute; border-radius: 50%;
+    background: var(--gold); opacity: 0.15;
+    animation: float linear infinite;
+  }
+
+  @keyframes float {
+    0% { transform: translateY(100vh) rotate(0deg); opacity: 0; }
+    10% { opacity: 0.15; }
+    90% { opacity: 0.15; }
+    100% { transform: translateY(-100px) rotate(720deg); opacity: 0; }
+  }
+
+  .hero-content {
+    max-width: 620px;
+    position: relative; z-index: 2;
+  }
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: rgba(201,162,39,0.1);
+    border: 1px solid rgba(201,162,39,0.3);
+    border-radius: 40px;
+    padding: 8px 18px;
+    font-size: 11px; letter-spacing: 3px;
+    text-transform: uppercase; color: var(--gold);
+    margin-bottom: 30px;
+  }
+  .hero-badge::before {
+    content: ''; width: 6px; height: 6px; border-radius: 50%;
+    background: var(--gold); animation: pulse 2s ease-in-out infinite;
+  }
+  @keyframes pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:0.5;transform:scale(0.8)} }
+
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    font-weight: 900;
+    color: var(--white);
+    line-height: 1.1;
+    margin-bottom: 24px;
+  }
+  .hero h1 em {
+    font-style: italic;
+    background: linear-gradient(135deg, var(--gold), var(--gold-light));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .hero-stats {
+    display: flex; gap: 8px; flex-wrap: wrap;
+    margin-bottom: 32px;
+  }
+  .hero-stat {
+    background: rgba(201,162,39,0.08);
+    border: 1px solid rgba(201,162,39,0.2);
+    border-radius: 4px;
+    padding: 6px 14px;
+    font-size: 12px; color: rgba(255,255,255,0.8);
+    font-weight: 500;
+  }
+  .hero-stat strong { color: var(--gold); }
+  .hero-buttons { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 8px; }
+
+  .hero-visual {
+    position: absolute; right: 5%; top: 50%;
+    transform: translateY(-50%);
+    width: 48%; max-width: 600px;
+    z-index: 2;
+  }
+  .tv-mockup {
+    width: 100%;
+    background: linear-gradient(145deg, #1e1e1e, #2a2a2a);
+    border-radius: 16px;
+    border: 2px solid rgba(201,162,39,0.3);
+    box-shadow: 0 40px 100px rgba(0,0,0,0.6), 0 0 60px rgba(201,162,39,0.1);
+    padding: 16px;
+    position: relative;
+  }
+  .tv-screen {
+    background: linear-gradient(145deg, #0d0d0d, #1a1008);
+    border-radius: 8px;
+    aspect-ratio: 16/9;
+    display: flex; align-items: center; justify-content: center;
+    position: relative; overflow: hidden;
+  }
+  .tv-screen::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: linear-gradient(135deg, rgba(201,162,39,0.1) 0%, transparent 50%, rgba(201,162,39,0.05) 100%);
+  }
+  .tv-play {
+    width: 60px; height: 60px;
+    background: rgba(201,162,39,0.2);
+    border: 2px solid var(--gold);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 20px;
+    animation: glow-pulse 3s ease-in-out infinite;
+  }
+  @keyframes glow-pulse {
+    0%,100%{box-shadow:0 0 20px rgba(201,162,39,0.3)}
+    50%{box-shadow:0 0 40px rgba(201,162,39,0.6)}
+  }
+  .tv-bottom { display: flex; align-items: center; justify-content: space-between; margin-top: 12px; padding: 0 4px; }
+  .tv-brand { font-family: 'Playfair Display', serif; font-size: 14px; color: var(--gold); letter-spacing: 2px; }
+  .tv-dots { display: flex; gap: 6px; }
+  .tv-dot { width: 8px; height: 8px; border-radius: 50%; background: rgba(201,162,39,0.4); }
+  .tv-dot:first-child { background: var(--gold); }
+
+  .devices-row {
+    display: flex; gap: 12px; margin-top: 16px;
+  }
+  .device-mini {
+    background: rgba(201,162,39,0.08);
+    border: 1px solid rgba(201,162,39,0.2);
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-size: 10px; color: rgba(255,255,255,0.6);
+    text-align: center;
+    flex: 1;
+  }
+  .device-mini .icon { font-size: 20px; display: block; margin-bottom: 4px; }
+
+  /* ---- STATS BAR ---- */
+  .stats-bar {
+    background: var(--black);
+    padding: 40px 5%;
+    display: flex; justify-content: center; gap: 80px; flex-wrap: wrap;
+  }
+  .stat-item { text-align: center; }
+  .stat-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    font-weight: 900;
+    background: linear-gradient(135deg, var(--gold), var(--gold-light));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .stat-label { font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: rgba(255,255,255,0.5); margin-top: 4px; }
+
+  /* ---- SECTIONS ---- */
+  section { padding: 90px 5%; }
+  .section-header { text-align: center; margin-bottom: 60px; }
+
+  /* ---- MOVIES SLIDER ---- */
+  .movies-section { background: var(--off-white); }
+  .slider-wrapper { position: relative; }
+  .movie-slider {
+    display: flex; gap: 20px;
+    overflow-x: auto; scroll-snap-type: x mandatory;
+    scrollbar-width: none; padding-bottom: 12px;
+    cursor: grab;
+  }
+  .movie-slider::-webkit-scrollbar { display: none; }
+  .movie-slider.grabbing { cursor: grabbing; }
+
+  .movie-card {
+    flex: 0 0 200px;
+    scroll-snap-align: start;
+    background: var(--white);
+    border: 1.5px solid rgba(201,162,39,0.15);
+    border-radius: 8px;
+    overflow: hidden;
+    transition: all 0.3s;
+    position: relative;
+  }
+  .movie-card:hover {
+    border-color: var(--gold);
+    transform: translateY(-6px);
+    box-shadow: 0 20px 50px rgba(201,162,39,0.2);
+  }
+  .movie-poster {
+    width: 100%; aspect-ratio: 2/3;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 48px;
+    position: relative; overflow: hidden;
+  }
+  .movie-poster::after {
+    content: '';
+    position: absolute; inset: 0;
+    background: linear-gradient(0deg, rgba(0,0,0,0.7) 0%, transparent 50%);
+  }
+  .movie-info { padding: 12px; }
+  .movie-title { font-size: 13px; font-weight: 600; margin-bottom: 6px; }
+  .stars { color: var(--gold); font-size: 11px; margin-bottom: 10px; }
+  .btn-watch {
+    display: block; text-align: center;
+    background: linear-gradient(135deg, var(--gold), var(--gold-light));
+    color: var(--black); border-radius: 2px;
+    padding: 7px; font-size: 10px;
+    font-weight: 700; letter-spacing: 1px;
+    text-decoration: none; text-transform: uppercase;
+    transition: all 0.2s;
+  }
+  .btn-watch:hover { box-shadow: 0 4px 15px rgba(201,162,39,0.4); }
+
+  .slider-arrow {
+    position: absolute; top: 50%; transform: translateY(-50%);
+    width: 44px; height: 44px;
+    background: var(--white);
+    border: 2px solid var(--gold);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    cursor: pointer; z-index: 10;
+    font-size: 18px; color: var(--gold);
+    transition: all 0.3s;
+    box-shadow: 0 4px 20px rgba(201,162,39,0.2);
+  }
+  .slider-arrow:hover { background: var(--gold); color: var(--black); }
+  .arrow-left { left: -22px; }
+  .arrow-right { right: -22px; }
+
+  /* ---- CHANNELS ---- */
+  .channels-section { background: var(--white); }
+  .channel-category { margin-bottom: 40px; }
+  .cat-title {
+    font-size: 13px; font-weight: 600; letter-spacing: 2px;
+    text-transform: uppercase; color: var(--black);
+    margin-bottom: 16px;
+    display: flex; align-items: center; gap: 10px;
+  }
+  .cat-title::after {
+    content: ''; flex: 1; height: 1px;
+    background: linear-gradient(90deg, rgba(201,162,39,0.3), transparent);
+  }
+  .channel-row {
+    display: flex; gap: 12px; overflow-x: auto;
+    scrollbar-width: none; padding-bottom: 8px;
+  }
+  .channel-row::-webkit-scrollbar { display: none; }
+  .channel-logo {
+    flex: 0 0 80px; height: 80px;
+    background: var(--off-white);
+    border: 1.5px solid rgba(201,162,39,0.15);
+    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 28px;
+    transition: all 0.3s;
+    cursor: pointer;
+  }
+  .channel-logo:hover {
+    border-color: var(--gold);
+    box-shadow: 0 0 20px rgba(201,162,39,0.3);
+    transform: scale(1.05);
+  }
+
+  /* ---- FEATURES ---- */
+  .features-section { background: var(--black); }
+  .features-section .section-title { color: var(--white); }
+  .features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+  }
+  .feature-card {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(201,162,39,0.15);
+    border-radius: 8px;
+    padding: 36px 28px;
+    transition: all 0.3s;
+    position: relative; overflow: hidden;
+  }
+  .feature-card::before {
+    content: '';
+    position: absolute; top: 0; left: 0; right: 0; height: 2px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    transform: scaleX(0); transition: transform 0.3s;
+  }
+  .feature-card:hover { border-color: rgba(201,162,39,0.4); background: rgba(201,162,39,0.05); }
+  .feature-card:hover::before { transform: scaleX(1); }
+  .feature-icon { font-size: 40px; margin-bottom: 20px; }
+  .feature-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem; color: var(--white);
+    margin-bottom: 12px;
+  }
+  .feature-desc { font-size: 14px; color: rgba(255,255,255,0.5); line-height: 1.7; }
+
+  /* ---- PRICING ---- */
+  .pricing-section { background: var(--off-white); }
+  .pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 24px; max-width: 1100px; margin: 0 auto;
+  }
+  .pricing-card {
+    background: var(--white);
+    border: 1.5px solid rgba(201,162,39,0.2);
+    border-radius: 8px; padding: 40px 32px;
+    position: relative; transition: all 0.3s;
+    text-align: center;
+  }
+  .pricing-card:hover {
+    border-color: var(--gold);
+    transform: translateY(-8px);
+    box-shadow: 0 30px 70px rgba(201,162,39,0.15);
+  }
+  .pricing-card.featured {
+    border-color: var(--gold);
+    background: var(--black);
+    transform: scale(1.04);
+    box-shadow: 0 30px 70px rgba(201,162,39,0.2);
+  }
+  .pricing-card.featured:hover { transform: scale(1.04) translateY(-8px); }
+  .best-badge {
+    position: absolute; top: -14px; left: 50%; transform: translateX(-50%);
+    background: linear-gradient(135deg, var(--gold), var(--gold-light));
+    color: var(--black);
+    font-size: 10px; font-weight: 700;
+    letter-spacing: 2px; text-transform: uppercase;
+    padding: 5px 18px; border-radius: 20px;
+    white-space: nowrap;
+  }
+  .plan-period {
+    font-size: 12px; letter-spacing: 3px;
+    text-transform: uppercase; color: var(--gold);
+    margin-bottom: 8px;
+  }
+  .plan-price {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem; font-weight: 900;
+    color: var(--black); margin-bottom: 4px;
+  }
+  .pricing-card.featured .plan-price { color: var(--white); }
+  .plan-price span { font-size: 1.2rem; vertical-align: super; }
+  .plan-note { font-size: 12px; color: var(--gray); margin-bottom: 28px; }
+  .plan-features {
+    list-style: none; margin-bottom: 32px; text-align: left;
+  }
+  .plan-features li {
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(201,162,39,0.1);
+    font-size: 13px; color: var(--black);
+    display: flex; align-items: center; gap: 8px;
+  }
+  .pricing-card.featured .plan-features li { color: rgba(255,255,255,0.75); }
+  .plan-features li::before { content: '✦'; color: var(--gold); font-size: 10px; flex-shrink: 0; }
+
+  /* ---- HOW IT WORKS ---- */
+  .how-section { background: var(--white); }
+  .steps-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 40px; position: relative;
+  }
+  .steps-grid::before {
+    content: '';
+    position: absolute; top: 36px; left: 10%; right: 10%;
+    height: 1px; background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  }
+  .step-card { text-align: center; }
+  .step-num {
+    width: 72px; height: 72px;
+    background: var(--white);
+    border: 2px solid var(--gold);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem; font-weight: 900;
+    color: var(--gold);
+    margin: 0 auto 20px;
+    box-shadow: 0 8px 30px rgba(201,162,39,0.15);
+  }
+  .step-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem; margin-bottom: 10px;
+  }
+  .step-desc { font-size: 13px; color: var(--gray); line-height: 1.6; }
+
+  /* ---- DEVICES ---- */
+  .devices-section { background: var(--off-white); }
+  .devices-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    gap: 20px; max-width: 900px; margin: 0 auto 40px;
+  }
+  .device-card {
+    background: var(--white);
+    border: 1.5px solid rgba(201,162,39,0.15);
+    border-radius: 8px; padding: 28px 16px;
+    text-align: center; transition: all 0.3s;
+  }
+  .device-card:hover {
+    border-color: var(--gold);
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(201,162,39,0.15);
+  }
+  .device-icon { font-size: 40px; margin-bottom: 12px; }
+  .device-name { font-size: 12px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; }
+
+  /* ---- TESTIMONIALS ---- */
+  .testimonials-section { background: var(--white); }
+  .testimonials-slider {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 24px;
+  }
+  .testimonial-card {
+    background: var(--off-white);
+    border: 1.5px solid rgba(201,162,39,0.15);
+    border-radius: 8px; padding: 36px 28px;
+    transition: all 0.3s;
+    position: relative;
+  }
+  .testimonial-card::before {
+    content: '"';
+    font-family: 'Playfair Display', serif;
+    font-size: 80px; color: rgba(201,162,39,0.15);
+    position: absolute; top: 10px; right: 20px;
+    line-height: 1;
+  }
+  .testimonial-card:hover { border-color: var(--gold); box-shadow: 0 12px 40px rgba(201,162,39,0.12); }
+  .t-stars { color: var(--gold); font-size: 14px; margin-bottom: 14px; }
+  .t-text { font-size: 14px; line-height: 1.8; color: #444; margin-bottom: 20px; }
+  .t-user { display: flex; align-items: center; gap: 12px; }
+  .t-avatar {
+    width: 44px; height: 44px; border-radius: 50%;
+    background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Playfair Display', serif; font-size: 1.1rem; color: var(--black);
+    font-weight: 700;
+  }
+  .t-name { font-weight: 600; font-size: 14px; }
+  .t-country { font-size: 11px; color: var(--gray); }
+
+  /* ---- FAQ ---- */
+  .faq-section { background: var(--off-white); }
+  .faq-list { max-width: 800px; margin: 0 auto; }
+  .faq-item {
+    border: 1px solid rgba(201,162,39,0.15);
+    border-radius: 6px; margin-bottom: 12px;
+    overflow: hidden; background: var(--white);
+  }
+  .faq-q {
+    padding: 20px 24px;
+    font-weight: 600; font-size: 15px;
+    cursor: pointer;
+    display: flex; justify-content: space-between; align-items: center;
+    transition: color 0.2s;
+  }
+  .faq-q:hover { color: var(--gold); }
+  .faq-icon { color: var(--gold); font-size: 20px; transition: transform 0.3s; }
+  .faq-a {
+    max-height: 0; overflow: hidden;
+    padding: 0 24px;
+    font-size: 14px; color: var(--gray); line-height: 1.8;
+    transition: max-height 0.4s ease, padding 0.3s;
+  }
+  .faq-item.open .faq-a { max-height: 200px; padding: 0 24px 20px; }
+  .faq-item.open .faq-icon { transform: rotate(45deg); }
+
+  /* ---- CONTACT ---- */
+  .contact-section { background: var(--black); }
+  .contact-section .section-title { color: var(--white); }
+  .contact-section .section-label { color: var(--gold); }
+  .contact-grid {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 60px; max-width: 900px; margin: 0 auto;
+  }
+  .contact-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem; color: var(--white);
+    margin-bottom: 24px;
+  }
+  .contact-item {
+    display: flex; align-items: flex-start; gap: 14px;
+    margin-bottom: 24px;
+  }
+  .contact-icon {
+    width: 44px; height: 44px;
+    background: rgba(201,162,39,0.1);
+    border: 1px solid rgba(201,162,39,0.3);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 18px; flex-shrink: 0;
+  }
+  .contact-detail { font-size: 14px; color: rgba(255,255,255,0.6); line-height: 1.6; }
+  .contact-detail a { color: var(--gold); text-decoration: none; }
+  .contact-detail strong { color: var(--white); display: block; margin-bottom: 2px; }
+  .wa-big {
+    display: flex; align-items: center; gap: 10px;
+    background: #25D366;
+    color: var(--white);
+    border: none; border-radius: 4px;
+    padding: 16px 28px;
+    font-family: 'Jost', sans-serif;
+    font-size: 14px; font-weight: 600;
+    letter-spacing: 1px; text-transform: uppercase;
+    text-decoration: none; cursor: pointer;
+    transition: all 0.3s;
+    margin-top: 8px; width: fit-content;
+  }
+  .wa-big:hover { background: #20b85a; transform: translateY(-2px); box-shadow: 0 8px 30px rgba(37,211,102,0.4); }
+
+  /* ---- FOOTER ---- */
+  footer {
+    background: #080808;
+    border-top: 1px solid rgba(201,162,39,0.15);
+    padding: 60px 5% 30px;
+  }
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 60px; margin-bottom: 50px;
+  }
+  .footer-brand { }
+  .footer-logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem; font-weight: 900;
+    color: var(--white); letter-spacing: 2px;
+    margin-bottom: 16px;
+  }
+  .footer-logo span { color: var(--gold); }
+  .footer-desc { font-size: 13px; color: rgba(255,255,255,0.4); line-height: 1.8; max-width: 320px; }
+  .footer-col h4 {
+    font-size: 11px; letter-spacing: 3px;
+    text-transform: uppercase; color: var(--gold);
+    margin-bottom: 20px; font-weight: 600;
+  }
+  .footer-links { list-style: none; }
+  .footer-links li { margin-bottom: 12px; }
+  .footer-links a {
+    font-size: 13px; color: rgba(255,255,255,0.4);
+    text-decoration: none; transition: color 0.2s;
+  }
+  .footer-links a:hover { color: var(--gold); }
+  .footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.06);
+    padding-top: 24px;
+    display: flex; justify-content: space-between; align-items: center;
+    flex-wrap: wrap; gap: 12px;
+  }
+  .footer-credit { font-size: 12px; color: rgba(255,255,255,0.3); }
+  .footer-credit a { color: var(--gold); text-decoration: none; }
+  .footer-social { display: flex; gap: 12px; }
+  .social-icon {
+    width: 36px; height: 36px;
+    border: 1px solid rgba(201,162,39,0.2);
+    border-radius: 4px;
+    display: flex; align-items: center; justify-content: center;
+    color: rgba(255,255,255,0.4);
+    font-size: 14px;
+    transition: all 0.3s; cursor: pointer; text-decoration: none;
+  }
+  .social-icon:hover { border-color: var(--gold); color: var(--gold); }
+
+  /* ---- SPORTS BANNER ---- */
+  .sports-banner {
+    background: linear-gradient(135deg, var(--black), #1a0a00);
+    border-top: 2px solid var(--gold);
+    border-bottom: 2px solid var(--gold);
+    padding: 50px 5%;
+    text-align: center;
+    position: relative; overflow: hidden;
+  }
+  .sports-banner::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: radial-gradient(ellipse 50% 80% at center, rgba(201,162,39,0.08) 0%, transparent 70%);
+  }
+  .sports-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.4rem, 3vw, 2rem);
+    color: var(--white); margin-bottom: 20px;
+    position: relative;
+  }
+  .sports-events {
+    display: flex; gap: 16px; flex-wrap: wrap;
+    justify-content: center; margin-bottom: 28px;
+  }
+  .sport-pill {
+    background: rgba(201,162,39,0.1);
+    border: 1px solid rgba(201,162,39,0.3);
+    border-radius: 40px;
+    padding: 10px 20px;
+    font-size: 13px; font-weight: 600;
+    color: var(--white);
+    display: flex; align-items: center; gap: 8px;
+  }
+  .live-dot {
+    width: 8px; height: 8px; border-radius: 50%;
+    background: #ff4444;
+    animation: pulse 1.5s ease-in-out infinite;
+  }
+
+  /* ---- SCROLL ANIMATIONS ---- */
+  .reveal {
+    opacity: 0; transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+  .reveal-left { opacity: 0; transform: translateX(-40px); transition: opacity 0.7s ease, transform 0.7s ease; }
+  .reveal-left.visible { opacity: 1; transform: translateX(0); }
+
+  /* ---- RESPONSIVE ---- */
+  @media (max-width: 900px) {
+    .nav-links, nav > .btn-primary { display: none; }
+    .hamburger { display: flex; }
+    nav.menu-open .nav-links {
+      display: flex; flex-direction: column;
+      position: fixed; top: 70px; left: 0; right: 0;
+      background: var(--white);
+      padding: 24px 5%;
+      border-bottom: 1px solid rgba(201,162,39,0.2);
+      gap: 20px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+    }
+    .hero-visual { display: none; }
+    .hero { padding: 120px 5% 80px; }
+    .hero-content { max-width: 100%; }
+    .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+    .contact-grid { grid-template-columns: 1fr; gap: 32px; }
+    .steps-grid::before { display: none; }
+    .hero-buttons { flex-direction: column; align-items: flex-start; }
+  }
+  @media (max-width: 600px) {
+    .pricing-card.featured { transform: scale(1); }
+    .pricing-card.featured:hover { transform: translateY(-8px); }
+    .stats-bar { gap: 32px; }
+    .arrow-left { left: -14px; }
+    .arrow-right { right: -14px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="logo">GOLD <span>8K</span></div>
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#plans">Plans</a></li>
+    <li><a href="#channels">Channels</a></li>
+    <li><a href="#features">Features</a></li>
+    <li><a href="#how">Installation</a></li>
+    <li><a href="#testimonials">Testimonials</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="https://wa.me/212691336847" target="_blank" class="btn-primary">Start Free Trial</a>
+  <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-particles" id="particles"></div>
+  <div class="hero-content">
+    <div class="hero-badge">✦ Premium IPTV Service 2026</div>
+    <h1>The Ultimate <em>Luxury IPTV</em> Experience</h1>
+    <div class="hero-stats">
+      <div class="hero-stat"><strong>68,000+</strong> Live Channels</div>
+      <div class="hero-stat"><strong>50,000+</strong> VOD Titles</div>
+      <div class="hero-stat"><strong>4K / 8K</strong> Quality</div>
+      <div class="hero-stat"><strong>Zero</strong> Buffering</div>
+    </div>
+    <div class="hero-buttons">
+      <a href="https://wa.me/212691336847" target="_blank" class="btn-primary">Start Free Trial</a>
+      <a href="#plans" class="btn-outline">View Plans</a>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="tv-mockup">
+      <div class="tv-screen">
+        <div class="tv-play">▶</div>
+      </div>
+      <div class="tv-bottom">
+        <span class="tv-brand">GOLD 8K</span>
+        <div class="tv-dots">
+          <div class="tv-dot"></div><div class="tv-dot"></div><div class="tv-dot"></div>
+        </div>
+      </div>
+    </div>
+    <div class="devices-row">
+      <div class="device-mini"><span class="icon">📱</span>iOS</div>
+      <div class="device-mini"><span class="icon">🤖</span>Android</div>
+      <div class="device-mini"><span class="icon">📺</span>Smart TV</div>
+      <div class="device-mini"><span class="icon">🔴</span>Firestick</div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS BAR -->
+<div class="stats-bar">
+  <div class="stat-item reveal">
+    <div class="stat-num">68K+</div>
+    <div class="stat-label">Live Channels</div>
+  </div>
+  <div class="stat-item reveal" style="transition-delay:.1s">
+    <div class="stat-num">50K+</div>
+    <div class="stat-label">VOD Movies</div>
+  </div>
+  <div class="stat-item reveal" style="transition-delay:.2s">
+    <div class="stat-num">8K</div>
+    <div class="stat-label">Ultra Quality</div>
+  </div>
+  <div class="stat-item reveal" style="transition-delay:.3s">
+    <div class="stat-num">99.9%</div>
+    <div class="stat-label">Uptime</div>
+  </div>
+  <div class="stat-item reveal" style="transition-delay:.4s">
+    <div class="stat-num">24/7</div>
+    <div class="stat-label">Support</div>
+  </div>
+</div>
+
+<!-- SPORTS LIVE BANNER -->
+<div class="sports-banner">
+  <p class="section-label" style="position:relative">Live Sports Events</p>
+  <h2 class="sports-title">Watch Live Sports — Never Miss a Match</h2>
+  <div class="sports-events">
+    <div class="sport-pill"><span class="live-dot"></span>⚽ UEFA Champions League</div>
+    <div class="sport-pill"><span class="live-dot"></span>🥊 UFC Fight Night</div>
+    <div class="sport-pill"><span class="live-dot"></span>🏀 NBA Playoffs</div>
+    <div class="sport-pill"><span class="live-dot"></span>🎾 Roland Garros</div>
+    <div class="sport-pill"><span class="live-dot"></span>🏎️ Formula 1 GP</div>
+    <div class="sport-pill"><span class="live-dot"></span>🏈 NFL Sunday</div>
+  </div>
+  <a href="https://wa.me/212691336847" target="_blank" class="btn-primary" style="font-size:13px">Watch Live Now</a>
+</div>
+
+<!-- MOVIES & SERIES SLIDER -->
+<section class="movies-section" id="vod">
+  <div class="section-header reveal">
+    <span class="section-label">On Demand</span>
+    <h2 class="section-title">Latest Movies & Series</h2>
+    <div class="gold-divider"></div>
+    <p style="font-size:14px;color:var(--gray);max-width:500px;margin:0 auto">Watch the newest blockbuster movies and trending TV shows in stunning 4K & 8K quality.</p>
+  </div>
+  <div class="slider-wrapper">
+    <div class="slider-arrow arrow-left" onclick="slideMovies(-1)">‹</div>
+    <div class="movie-slider" id="movieSlider">
+      <!-- Cards populated by JS -->
+    </div>
+    <div class="slider-arrow arrow-right" onclick="slideMovies(1)">›</div>
+  </div>
+</section>
+
+<!-- LIVE CHANNELS -->
+<section class="channels-section" id="channels">
+  <div class="section-header reveal">
+    <span class="section-label">Live Television</span>
+    <h2 class="section-title">68,000+ Live Channels</h2>
+    <div class="gold-divider"></div>
+  </div>
+
+  <div class="channel-category">
+    <div class="cat-title">⚽ Sports Channels</div>
+    <div class="channel-row">
+      <div class="channel-logo">⚽</div><div class="channel-logo">🏀</div>
+      <div class="channel-logo">🎾</div><div class="channel-logo">🏈</div>
+      <div class="channel-logo">🥊</div><div class="channel-logo">🏎️</div>
+      <div class="channel-logo">🏊</div><div class="channel-logo">⛳</div>
+      <div class="channel-logo">🏒</div><div class="channel-logo">🏋️</div>
+    </div>
+  </div>
+  <div class="channel-category">
+    <div class="cat-title">📰 News Channels</div>
+    <div class="channel-row">
+      <div class="channel-logo">📡</div><div class="channel-logo">🌍</div>
+      <div class="channel-logo">📺</div><div class="channel-logo">🗞️</div>
+      <div class="channel-logo">📰</div><div class="channel-logo">🔴</div>
+      <div class="channel-logo">🌐</div><div class="channel-logo">📻</div>
+    </div>
+  </div>
+  <div class="channel-category">
+    <div class="cat-title">🎬 Entertainment</div>
+    <div class="channel-row">
+      <div class="channel-logo">🎬</div><div class="channel-logo">🎭</div>
+      <div class="channel-logo">🎵</div><div class="channel-logo">🎮</div>
+      <div class="channel-logo">🎪</div><div class="channel-logo">🌟</div>
+      <div class="channel-logo">🎠</div><div class="channel-logo">🎡</div>
+    </div>
+  </div>
+  <div class="channel-category">
+    <div class="cat-title">🧒 Kids Channels</div>
+    <div class="channel-row">
+      <div class="channel-logo">🧸</div><div class="channel-logo">🦄</div>
+      <div class="channel-logo">🐭</div><div class="channel-logo">🦁</div>
+      <div class="channel-logo">🐯</div><div class="channel-logo">🐸</div>
+      <div class="channel-logo">🚂</div><div class="channel-logo">🌈</div>
+    </div>
+  </div>
+  <div class="channel-category">
+    <div class="cat-title">🌍 International Channels</div>
+    <div class="channel-row">
+      <div class="channel-logo">🇬🇧</div><div class="channel-logo">🇫🇷</div>
+      <div class="channel-logo">🇩🇪</div><div class="channel-logo">🇪🇸</div>
+      <div class="channel-logo">🇮🇹</div><div class="channel-logo">🇦🇪</div>
+      <div class="channel-logo">🇺🇸</div><div class="channel-logo">🇲🇦</div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features-section" id="features">
+  <div class="section-header reveal">
+    <span class="section-label" style="color:var(--gold)">Why Choose Us</span>
+    <h2 class="section-title" style="color:var(--white)">Premium Features</h2>
+    <div class="gold-divider"></div>
+  </div>
+  <div class="features-grid">
+    <div class="feature-card reveal" style="transition-delay:.0s">
+      <div class="feature-icon">🏆</div>
+      <div class="feature-title">Premium 4K / 8K / FHD Streaming</div>
+      <div class="feature-desc">Crystal-clear picture quality with HDR support. Experience cinema-grade visuals from your living room.</div>
+    </div>
+    <div class="feature-card reveal" style="transition-delay:.1s">
+      <div class="feature-icon">📡</div>
+      <div class="feature-title">Live TV, Sports & Movies</div>
+      <div class="feature-desc">Access 68,000+ live channels including premium sports, international news, and entertainment 24/7.</div>
+    </div>
+    <div class="feature-card reveal" style="transition-delay:.2s">
+      <div class="feature-icon">📱</div>
+      <div class="feature-title">Multi-Device Compatibility</div>
+      <div class="feature-desc">Stream on Smart TV, Android, iOS, Firestick, MAG, PC and more. All on one subscription.</div>
+    </div>
+    <div class="feature-card reveal" style="transition-delay:.3s">
+      <div class="feature-icon">⚡</div>
+      <div class="feature-title">Ultra Fast Servers</div>
+      <div class="feature-desc">Globally distributed server infrastructure ensures lightning-fast stream delivery wherever you are.</div>
+    </div>
+    <div class="feature-card reveal" style="transition-delay:.4s">
+      <div class="feature-icon">🛡️</div>
+      <div class="feature-title">Zero Buffering Technology</div>
+      <div class="feature-desc">Adaptive bitrate technology guarantees uninterrupted streaming even on slower connections.</div>
+    </div>
+    <div class="feature-card reveal" style="transition-delay:.5s">
+      <div class="feature-icon">💬</div>
+      <div class="feature-title">24/7 Customer Support</div>
+      <div class="feature-desc">Our dedicated support team is always available via WhatsApp to assist you instantly.</div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="pricing-section" id="plans">
+  <div class="section-header reveal">
+    <span class="section-label">Transparent Pricing</span>
+    <h2 class="section-title">Choose Your Plan</h2>
+    <div class="gold-divider"></div>
+    <p style="font-size:14px;color:var(--gray)">All plans include full access. No hidden fees.</p>
+  </div>
+  <div class="pricing-grid">
+    <div class="pricing-card reveal">
+      <div class="plan-period">1 Month</div>
+      <div class="plan-price"><span>$</span>12</div>
+      <div class="plan-note">Monthly subscription</div>
+      <ul class="plan-features">
+        <li>68,000+ Channels</li>
+        <li>50,000+ VOD</li>
+        <li>FHD / 4K Quality</li>
+        <li>EPG Guide Included</li>
+        <li>1 Active Connection</li>
+        <li>All Devices Supported</li>
+        <li>24/7 Support</li>
+      </ul>
+      <a href="https://wa.me/212691336847" target="_blank" class="btn-outline" style="width:100%;text-align:center;display:block">Buy Now</a>
+    </div>
+
+    <div class="pricing-card reveal" style="transition-delay:.1s">
+      <div class="plan-period">3 Months</div>
+      <div class="plan-price"><span>$</span>28</div>
+      <div class="plan-note">Save 22% · $9.3/month</div>
+      <ul class="plan-features">
+        <li>68,000+ Channels</li>
+        <li>50,000+ VOD</li>
+        <li>FHD / 4K Quality</li>
+        <li>EPG Guide Included</li>
+        <li>1 Active Connection</li>
+        <li>All Devices Supported</li>
+        <li>24/7 Priority Support</li>
+      </ul>
+      <a href="https://wa.me/212691336847" target="_blank" class="btn-outline" style="width:100%;text-align:center;display:block">Buy Now</a>
+    </div>
+
+    <div class="pricing-card featured reveal" style="transition-delay:.2s">
+      <div class="best-badge">✦ Best Value</div>
+      <div class="plan-period">6 Months</div>
+      <div class="plan-price" style="color:var(--gold)"><span>$</span>45</div>
+      <div class="plan-note" style="color:rgba(255,255,255,0.4)">Save 37% · $7.5/month</div>
+      <ul class="plan-features">
+        <li>68,000+ Channels</li>
+        <li>50,000+ VOD</li>
+        <li>4K / 8K Quality</li>
+        <li>EPG Guide Included</li>
+        <li>2 Active Connections</li>
+        <li>All Devices Supported</li>
+        <li>24/7 VIP Support</li>
+      </ul>
+      <a href="https://wa.me/212691336847" target="_blank" class="btn-primary" style="width:100%;text-align:center;display:block">Buy Now</a>
+    </div>
+
+    <div class="pricing-card reveal" style="transition-delay:.3s">
+      <div class="plan-period">12 Months</div>
+      <div class="plan-price"><span>$</span>75</div>
+      <div class="plan-note">Save 48% · $6.25/month</div>
+      <ul class="plan-features">
+        <li>68,000+ Channels</li>
+        <li>50,000+ VOD</li>
+        <li>4K / 8K Quality</li>
+        <li>EPG Guide Included</li>
+        <li>2 Active Connections</li>
+        <li>All Devices Supported</li>
+        <li>24/7 Dedicated Support</li>
+      </ul>
+      <a href="https://wa.me/212691336847" target="_blank" class="btn-outline" style="width:100%;text-align:center;display:block">Buy Now</a>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="how-section" id="how">
+  <div class="section-header reveal">
+    <span class="section-label">Get Started</span>
+    <h2 class="section-title">Start Streaming in 4 Steps</h2>
+    <div class="gold-divider"></div>
+  </div>
+  <div class="steps-grid">
+    <div class="step-card reveal">
+      <div class="step-num">1</div>
+      <div class="step-title">Choose Your Plan</div>
+      <div class="step-desc">Browse our transparent pricing and select the subscription that fits your needs.</div>
+    </div>
+    <div class="step-card reveal" style="transition-delay:.15s">
+      <div class="step-num">2</div>
+      <div class="step-title">Receive Login Details</div>
+      <div class="step-desc">We send your credentials instantly via WhatsApp — within minutes of payment.</div>
+    </div>
+    <div class="step-card reveal" style="transition-delay:.3s">
+      <div class="step-num">3</div>
+      <div class="step-title">Install on Any Device</div>
+      <div class="step-desc">Simple setup on Smart TV, Firestick, Android, iOS, or any compatible device.</div>
+    </div>
+    <div class="step-card reveal" style="transition-delay:.45s">
+      <div class="step-num">4</div>
+      <div class="step-title">Start Streaming</div>
+      <div class="step-desc">Enjoy 68,000+ channels and 50,000+ VOD titles in stunning 8K quality.</div>
+    </div>
+  </div>
+</section>
+
+<!-- DEVICES -->
+<section class="devices-section" id="devices">
+  <div class="section-header reveal">
+    <span class="section-label">Compatibility</span>
+    <h2 class="section-title">All Your Devices</h2>
+    <div class="gold-divider"></div>
+  </div>
+  <div class="devices-grid">
+    <div class="device-card reveal">
+      <div class="device-icon">📺</div>
+      <div class="device-name">Smart TV</div>
+    </div>
+    <div class="device-card reveal" style="transition-delay:.08s">
+      <div class="device-icon">🤖</div>
+      <div class="device-name">Android</div>
+    </div>
+    <div class="device-card reveal" style="transition-delay:.16s">
+      <div class="device-icon">🍎</div>
+      <div class="device-name">iOS</div>
+    </div>
+    <div class="device-card reveal" style="transition-delay:.24s">
+      <div class="device-icon">🔴</div>
+      <div class="device-name">Firestick</div>
+    </div>
+    <div class="device-card reveal" style="transition-delay:.32s">
+      <div class="device-icon">📡</div>
+      <div class="device-name">MAG Box</div>
+    </div>
+    <div class="device-card reveal" style="transition-delay:.40s">
+      <div class="device-icon">🖥️</div>
+      <div class="device-name">TiviMate</div>
+    </div>
+  </div>
+  <div style="text-align:center;margin-top:20px">
+    <a href="https://wa.me/212691336847" target="_blank" class="btn-outline">Download Channel List</a>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials-section" id="testimonials">
+  <div class="section-header reveal">
+    <span class="section-label">Reviews</span>
+    <h2 class="section-title">What Our Clients Say</h2>
+    <div class="gold-divider"></div>
+  </div>
+  <div class="testimonials-slider">
+    <div class="testimonial-card reveal">
+      <div class="t-stars">★★★★★</div>
+      <p class="t-text">Absolutely stunning quality. I switched from a well-known competitor and the difference is night and day. Zero buffering on my 4K TV during the Champions League final.</p>
+      <div class="t-user">
+        <div class="t-avatar">JM</div>
+        <div>
+          <div class="t-name">James M.</div>
+          <div class="t-country">🇬🇧 United Kingdom</div>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial-card reveal" style="transition-delay:.15s">
+      <div class="t-stars">★★★★★</div>
+      <p class="t-text">I have been using GOLD 8K for 8 months. The support team responds within minutes on WhatsApp. Incredible service, premium quality content.</p>
+      <div class="t-user">
+        <div class="t-avatar">SA</div>
+        <div>
+          <div class="t-name">Sofia A.</div>
+          <div class="t-country">🇩🇪 Germany</div>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial-card reveal" style="transition-delay:.3s">
+      <div class="t-stars">★★★★★</div>
+      <p class="t-text">The 8K channels are mind-blowing. I use it on my Firestick and three other devices simultaneously. Best investment for my family's entertainment.</p>
+      <div class="t-user">
+        <div class="t-avatar">KH</div>
+        <div>
+          <div class="t-name">Karim H.</div>
+          <div class="t-country">🇫🇷 France</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq-section">
+  <div class="section-header reveal">
+    <span class="section-label">Common Questions</span>
+    <h2 class="section-title">FAQ</h2>
+    <div class="gold-divider"></div>
+  </div>
+  <div class="faq-list">
+    <div class="faq-item reveal">
+      <div class="faq-q" onclick="toggleFaq(this)">
+        How do I install IPTV?
+        <span class="faq-icon">+</span>
+      </div>
+      <div class="faq-a">After purchase, we send you a setup guide via WhatsApp. Installation takes under 5 minutes on any device. We support Smart TV, Firestick, Android, iOS, MAG and more.</div>
+    </div>
+    <div class="faq-item reveal" style="transition-delay:.05s">
+      <div class="faq-q" onclick="toggleFaq(this)">
+        Which devices are supported?
+        <span class="faq-icon">+</span>
+      </div>
+      <div class="faq-a">GOLD 8K works on Smart TVs (Samsung, LG, Sony), Amazon Firestick, Android phones & tablets, iPhones & iPads, MAG boxes, TiviMate, and desktop computers.</div>
+    </div>
+    <div class="faq-item reveal" style="transition-delay:.1s">
+      <div class="faq-q" onclick="toggleFaq(this)">
+        How do I receive my login details?
+        <span class="faq-icon">+</span>
+      </div>
+      <div class="faq-a">All login credentials are sent directly to your WhatsApp within a few minutes after payment confirmation. Our team is available 24/7 to ensure smooth setup.</div>
+    </div>
+    <div class="faq-item reveal" style="transition-delay:.15s">
+      <div class="faq-q" onclick="toggleFaq(this)">
+        What payment methods are accepted?
+        <span class="faq-icon">+</span>
+      </div>
+      <div class="faq-a">We accept multiple secure payment options. Contact us on WhatsApp to discuss the best payment method available in your country.</div>
+    </div>
+    <div class="faq-item reveal" style="transition-delay:.2s">
+      <div class="faq-q" onclick="toggleFaq(this)">
+        Is there a free trial available?
+        <span class="faq-icon">+</span>
+      </div>
+      <div class="faq-a">Yes! Contact us on WhatsApp and we will provide you with a free trial so you can experience the quality of GOLD 8K before subscribing.</div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+  <div class="section-header reveal">
+    <span class="section-label">Get In Touch</span>
+    <h2 class="section-title" style="color:var(--white)">Contact Us</h2>
+    <div class="gold-divider"></div>
+  </div>
+  <div class="contact-grid">
+    <div class="contact-info reveal-left">
+      <h3>We're here to help</h3>
+      <div class="contact-item">
+        <div class="contact-icon">📱</div>
+        <div class="contact-detail">
+          <strong>WhatsApp / Phone</strong>
+          <a href="https://wa.me/212691336847">+212 691-336847</a>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">✉️</div>
+        <div class="contact-detail">
+          <strong>Email</strong>
+          <a href="mailto:theproelk@gmail.com">theproelk@gmail.com</a>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">⏰</div>
+        <div class="contact-detail">
+          <strong>Response Time</strong>
+          Available 24/7 — usually within minutes
+        </div>
+      </div>
+    </div>
+    <div class="reveal" style="display:flex;flex-direction:column;justify-content:center;gap:20px">
+      <p style="font-size:15px;color:rgba(255,255,255,0.6);line-height:1.8">The fastest way to reach us is via WhatsApp. Click the button below and our team will respond instantly to help you get started or answer any questions.</p>
+      <a href="https://wa.me/212691336847" target="_blank" class="wa-big">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Chat on WhatsApp
+      </a>
+      <a href="mailto:theproelk@gmail.com" class="btn-outline" style="width:fit-content">Send Email</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="footer-logo">GOLD <span>8K</span></div>
+      <p class="footer-desc">The world's most premium IPTV streaming service. 68,000+ channels, 50,000+ VOD titles, all in 4K and 8K. Zero buffering. Zero compromise.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul class="footer-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#plans">Plans</a></li>
+        <li><a href="#channels">Channels</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#how">Installation</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Legal</h4>
+      <ul class="footer-links">
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms of Service</a></li>
+        <li><a href="#">Refund Policy</a></li>
+      </ul>
+      <h4 style="margin-top:28px">Contact</h4>
+      <ul class="footer-links">
+        <li><a href="https://wa.me/212691336847">WhatsApp: +212 691-336847</a></li>
+        <li><a href="mailto:theproelk@gmail.com">theproelk@gmail.com</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-credit">
+      © 2026 GOLD 8K · All rights reserved · Website Powered by <a href="#">4KIPTVS.COM</a> — By <strong>KHALID</strong>
+    </div>
+    <div class="footer-social">
+      <a class="social-icon" href="https://wa.me/212691336847" target="_blank">💬</a>
+      <a class="social-icon" href="mailto:theproelk@gmail.com">✉</a>
+      <a class="social-icon" href="#">📘</a>
+      <a class="social-icon" href="#">📸</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+// ---- MOVIES DATA ----
+const movies = [
+  { title: "Dune: Messiah", emoji: "🏜️", bg: "#2d1810", stars: "★★★★★" },
+  { title: "The Batman 2", emoji: "🦇", bg: "#0d0d1a", stars: "★★★★★" },
+  { title: "Avengers: Kang Dynasty", emoji: "⚡", bg: "#1a0a2e", stars: "★★★★½" },
+  { title: "Mission: Impossible 8", emoji: "💣", bg: "#1a1a0a", stars: "★★★★★" },
+  { title: "Gladiator III", emoji: "⚔️", bg: "#2a1400", stars: "★★★★½" },
+  { title: "Fast & Furious 11", emoji: "🚗", bg: "#0a1a2a", stars: "★★★★☆" },
+  { title: "John Wick 5", emoji: "🔫", bg: "#1a0a0a", stars: "★★★★★" },
+  { title: "Top Gun: Dark Sky", emoji: "✈️", bg: "#0a1520", stars: "★★★★½" },
+  { title: "Jurassic World 4", emoji: "🦕", bg: "#0d2010", stars: "★★★★☆" },
+  { title: "Star Wars: New Order", emoji: "⭐", bg: "#0a0a1a", stars: "★★★★★" },
+  { title: "Black Panther 3", emoji: "🐆", bg: "#0d0d0d", stars: "★★★★½" },
+  { title: "Inception 2", emoji: "💫", bg: "#0a0a2a", stars: "★★★★★" },
+];
+
+const slider = document.getElementById('movieSlider');
+movies.forEach(m => {
+  slider.innerHTML += `
+  <div class="movie-card">
+    <div class="movie-poster" style="background:${m.bg}">
+      <span style="font-size:64px;position:relative;z-index:1">${m.emoji}</span>
+    </div>
+    <div class="movie-info">
+      <div class="movie-title">${m.title}</div>
+      <div class="stars">${m.stars}</div>
+      <a href="https://wa.me/212691336847" target="_blank" class="btn-watch">Watch Now</a>
+    </div>
+  </div>`;
+});
+
+// Drag scroll
+let isDown = false, startX, scrollLeft;
+slider.addEventListener('mousedown', e => {
+  isDown = true; slider.classList.add('grabbing');
+  startX = e.pageX - slider.offsetLeft;
+  scrollLeft = slider.scrollLeft;
+});
+slider.addEventListener('mouseleave', () => { isDown = false; slider.classList.remove('grabbing'); });
+slider.addEventListener('mouseup', () => { isDown = false; slider.classList.remove('grabbing'); });
+slider.addEventListener('mousemove', e => {
+  if (!isDown) return;
+  e.preventDefault();
+  const x = e.pageX - slider.offsetLeft;
+  slider.scrollLeft = scrollLeft - (x - startX) * 1.5;
+});
+
+function slideMovies(dir) {
+  slider.scrollBy({ left: dir * 440, behavior: 'smooth' });
+}
+
+// ---- NAV ----
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll', () => {
+  navbar.classList.toggle('scrolled', window.scrollY > 50);
+});
+
+function toggleMenu() {
+  navbar.classList.toggle('menu-open');
+}
+
+// ---- FAQ ----
+function toggleFaq(el) {
+  const item = el.parentElement;
+  const wasOpen = item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+  if (!wasOpen) item.classList.add('open');
+}
+
+// ---- SCROLL REVEAL ----
+const reveals = document.querySelectorAll('.reveal, .reveal-left');
+const io = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
+  });
+}, { threshold: 0.12 });
+reveals.forEach(r => io.observe(r));
+
+// ---- PARTICLES ----
+const pContainer = document.getElementById('particles');
+for (let i = 0; i < 20; i++) {
+  const p = document.createElement('div');
+  p.className = 'particle';
+  const size = Math.random() * 6 + 2;
+  p.style.cssText = `
+    width: ${size}px; height: ${size}px;
+    left: ${Math.random() * 100}%;
+    animation-duration: ${Math.random() * 15 + 10}s;
+    animation-delay: ${Math.random() * 10}s;
+  `;
+  pContainer.appendChild(p);
+}
+</script>
+</body>
+</html>
